@@ -18,7 +18,7 @@ I'm a developer passionate about building useful software, exploring new technol
 
 ### 🛠️ Tech Stack
 
-`Python` `NumPy` `OpenCV` `Git` `GitHub` `HTML` `CSS` `JavaScript`
+`Python` `NumPy` `OpenCV` `Git` `GitHub` `Scipy` `Matplotlib` `HTML` `CSS` `JavaScript`
 
 ### 🎯 My Mission
 
