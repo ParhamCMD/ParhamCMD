@@ -1,16 +1,33 @@
-## Hi there 👋
+# 👋 Hey, I'm Parham!
 
-<!--
-**ParhamCMD/ParhamCMD** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🐍 Python Developer | Open Source Enthusiast
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a developer passionate about building useful software, exploring new technologies, and turning ideas into real projects.
+
+---
+
+### 🚀 About Me
+
+- 🐍 Python Developer
+- 🤖 Exploring Artificial Intelligence & Machine Learning
+- 👁️ Interested in Computer Vision
+- 💻 Building practical software projects
+- 🌍 Open Source enthusiast
+
+### 🛠️ Tech Stack
+
+`Python` `NumPy` `OpenCV` `Git` `GitHub` `HTML` `CSS` `JavaScript`
+
+### 🎯 My Mission
+
+Building useful, creative, and accessible software for developers around the world.
+
+### 📌 Featured Projects
+
+More projects coming soon!
+
+---
+
+*Building. Learning. Improving.* 🚀
