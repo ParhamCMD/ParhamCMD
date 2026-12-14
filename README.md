@@ -29,7 +29,7 @@ Hi! I'm **Parham**, a Python developer interested in building practical software
   <img src="https://skillicons.dev/icons?i=python,html,css,js,git,github" alt="Python, HTML, CSS, JavaScript, Git and GitHub" />
 </p>
 
-**Libraries & tools:** NumPy · OpenCV · Tkinter
+**Libraries & tools:** NumPy · OpenCV · Tkinter · Pandas
 
 ## `> projects --featured`
 
