@@ -26,7 +26,7 @@ Hi! I'm **Parham**, a Python developer interested in building practical software
 ## `> tech --stack`
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,html,css,js,git,github" alt="Python, HTML, CSS, JavaScript, Git and GitHub" />
+  <img src="https://skillicons.dev/icons?i=python,cpp,arduino,git,github" alt="Python, C++, Arduino, Git and GitHub" />
 </p>
 
 **Libraries & tools:** NumPy · OpenCV · Tkinter · Pandas
