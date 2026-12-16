@@ -49,6 +49,9 @@ Build useful things. Share what I learn. Make software better, one commit at a t
 - Youtube: [@ArtifyImageAI](https://www.youtube.com/@ArtifyImageAI)
   
 ---
+<img src="https://cdn.simpleicons.org/github/white" width="18" /> GitHub: @ParhamCMD — https://github.com/ParhamCMD
+
+<img src="https://cdn.simpleicons.org/youtube/FF0000" width="18" /> YouTube: @ArtifyImageAI — https://www.youtube.com/@ArtifyImageAI
 
 <div align="center">
 
