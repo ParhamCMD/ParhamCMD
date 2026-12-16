@@ -46,7 +46,8 @@ Build useful things. Share what I learn. Make software better, one commit at a t
 ## `> connect`
 
 - GitHub: [@ParhamCMD](https://github.com/ParhamCMD)
-
+- Youtube: [@ParhamCMD](https://youtub.com/ParhamCMD)
+  
 ---
 
 <div align="center">
