@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:0B3D91,100:050816&height=190&section=header&text=ParhamCMD&fontSize=54&fontColor=EAF2FF&fontAlignY=38&desc=Python%20Developer%20%7C%20Building%20useful%20things&descAlignY=62&descSize=16" width="100%" alt="ParhamCMD banner" />
 
-### `01001000 01100101 01101100 01101100 01101111` &nbsp; <span style="color:#ff4040">ERROR</span>
+### `01001000 01100101 01101100 01101100 01101111` &nbsp; <span style="color:#ff4040"></span>
 
 **Python Developer · Open Source Learner · Builder**
 
